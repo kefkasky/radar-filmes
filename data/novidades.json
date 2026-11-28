@@ -1,126 +1,4 @@
 {
- "2026-11-21": [
-  {
-   "t": "Sobrenatural: Agora Entre Nós",
-   "a": "2026",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 64.9,
-   "tipo": "movie",
-   "chave": "movie:1291595",
-   "n": 7.7,
-   "v": 1083
-  },
-  {
-   "t": "Tipo Irmãs",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 50.8,
-   "tipo": "movie",
-   "chave": "movie:1595124",
-   "n": 6.5,
-   "v": 18
-  },
-  {
-   "t": "Estrada das Lágrimas",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 41.3,
-   "tipo": "tv",
-   "chave": "tv:300523",
-   "n": 7.8,
-   "v": 5
-  },
-  {
-   "t": "Ilha do Medo",
-   "a": "2010",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 20.3,
-   "tipo": "movie",
-   "chave": "movie:11324",
-   "n": 8.2,
-   "v": 26862
-  },
-  {
-   "t": "Vicentina Pede Desculpas",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 13.7,
-   "tipo": "movie",
-   "chave": "movie:1307474",
-   "n": 8.4,
-   "v": 4
-  },
-  {
-   "t": "Um Duende em Nova York",
-   "a": "2003",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 12.7,
-   "tipo": "movie",
-   "chave": "movie:10719",
-   "n": 6.7,
-   "v": 4798
-  },
-  {
-   "t": "Rush: No Limite da Emoção",
-   "a": "2013",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 10.3,
-   "tipo": "movie",
-   "chave": "movie:96721",
-   "n": 7.7,
-   "v": 8180
-  },
-  {
-   "t": "A Grande Aposta",
-   "a": "2015",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 10.2,
-   "tipo": "movie",
-   "chave": "movie:318846",
-   "n": 7.4,
-   "v": 10275
-  },
-  {
-   "t": "13 Horas: Os Soldados Secretos de Benghazi",
-   "a": "2016",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 8.9,
-   "tipo": "movie",
-   "chave": "movie:300671",
-   "n": 7.3,
-   "v": 4150
-  },
-  {
-   "t": "Em Um Mundo Melhor",
-   "a": "2010",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 1.9,
-   "tipo": "movie",
-   "chave": "movie:44716",
-   "n": 7.1,
-   "v": 483
-  }
- ],
  "2026-11-22": [
   {
    "t": "Terra da Máfia",
@@ -539,6 +417,152 @@
    "chave": "movie:10687",
    "n": 6.6,
    "v": 662
+  }
+ ],
+ "2026-11-28": [
+  {
+   "t": "Homem-Aranha: Um Novo Dia",
+   "a": "2026",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 300.4,
+   "tipo": "movie",
+   "chave": "movie:969681",
+   "n": 8.5,
+   "v": 7173
+  },
+  {
+   "t": "Quasímodo: A Alma de Paris",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 54.0,
+   "tipo": "movie",
+   "chave": "movie:1480665",
+   "n": 7.4,
+   "v": 21
+  },
+  {
+   "t": "O Menino",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 22.7,
+   "tipo": "movie",
+   "chave": "movie:1506401",
+   "n": 6.0,
+   "v": 2
+  },
+  {
+   "t": "Fogo Contra Fogo",
+   "a": "1995",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 20.6,
+   "tipo": "movie",
+   "chave": "movie:949",
+   "n": 8.0,
+   "v": 8948
+  },
+  {
+   "t": "As Branquelas",
+   "a": "2004",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 18.9,
+   "tipo": "movie",
+   "chave": "movie:12153",
+   "n": 7.0,
+   "v": 4869
+  },
+  {
+   "t": "हनुमान अंश",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 15.0,
+   "tipo": "movie",
+   "chave": "movie:1709391",
+   "n": 7.7,
+   "v": 17
+  },
+  {
+   "t": "7 كلاب",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 14.4,
+   "tipo": "movie",
+   "chave": "movie:1316427",
+   "n": 5.8,
+   "v": 16
+  },
+  {
+   "t": "Sonic: O Filme",
+   "a": "2020",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 11.9,
+   "tipo": "movie",
+   "chave": "movie:454626",
+   "n": 7.3,
+   "v": 10696
+  },
+  {
+   "t": "O Homem-Cão",
+   "a": "2025",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 8.3,
+   "tipo": "movie",
+   "chave": "movie:774370",
+   "n": 7.4,
+   "v": 408
+  },
+  {
+   "t": "Pai em Tempo Integral",
+   "a": "2026",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 6.0,
+   "tipo": "movie",
+   "chave": "movie:1440050",
+   "n": 7.0,
+   "v": 143
+  },
+  {
+   "t": "Ad Astra - Rumo às Estrelas",
+   "a": "2019",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 4.3,
+   "tipo": "movie",
+   "chave": "movie:419704",
+   "n": 6.1,
+   "v": 7571
+  },
+  {
+   "t": "Desculpe Te Incomodar",
+   "a": "2018",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 4.1,
+   "tipo": "movie",
+   "chave": "movie:424781",
+   "n": 6.8,
+   "v": 1897
   }
  ]
 }
