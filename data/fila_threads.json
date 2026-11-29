@@ -1,1 +1,91 @@
-[]
+[
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "top10",
+  "texto": "🔟 Top 10 que chegaram no streaming essa semana\n\n1. O Verão Que Mudou Minha Vida · Globoplay\n2. Homem-Aranha: Um Novo Dia · HBO Max\n3. Blade Runner 2099 · Prime Video\n4. Yellowjackets · Prime Video\n5. The Mosquito Bowl · Netflix\n6. The Nanny · Prime Video\n7. Weeds · Prime Video\n8. Quasímodo: A Alma de Paris · Netflix\n9. Correndo para o Natal · Prime Video\n10. Crimes Graves · Prime Video\n\nSalva pra não esquecer e marca quem precisa ver 👀\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_01-0f4379ebdf.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_02-ccccafebd2.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_03-2ce9537b8b.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_04-b42a3f42de.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_05-abe53cb53d.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_06-b2b140dbdf.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_07-dd09a93765.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_08-5a5577e7cc.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_09-fdfe490fbb.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/top10_10-8a22084b2b.jpg"
+  ]
+ },
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova no Globoplay: O Verão Que Mudou Minha Vida (2022)\n⭐ 8,0 · Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Globoplay",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/alerta_1-121068c159.jpg"
+ },
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: दृश्यम: आखिरी हिस्सा (2026)\nThriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/alerta_2-849309a175.jpg"
+ },
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "tipo": "previa_indicacao",
+  "texto": "😂 Hoje às 18h tem indicação de domingo: uma comédia pra fechar o fim de semana rindo.\n\nSai aqui e no Insta @radardatela 👀",
+  "topico": "Filmes"
+ },
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "tipo": "gancho_top10",
+  "texto": "🔟 O que mais bombou no streaming essa semana:\n\n1. O Verão Que Mudou Minha Vida · Globoplay\n2. Homem-Aranha: Um Novo Dia · HBO Max\n3. Blade Runner 2099 · Prime Video\n\n…o top 10 completo tá no nosso Insta @radardatela 👀",
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-11-29T12:20:00-03:00",
+  "rede": "x",
+  "tipo": "gancho_top10",
+  "texto": "🔟 O que mais bombou no streaming essa semana:\n\n1. O Verão Que Mudou Minha Vida · Globoplay\n2. Homem-Aranha: Um Novo Dia · HBO Max\n3. Blade Runner 2099 · Prime Video\n\n…o top 10 completo tá no nosso Insta (@radardatela) 👀"
+ },
+ {
+  "quando": "2026-11-29T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. O Verão Que Mudou Minha Vida · Globoplay\n2. दृश्यम: आखिरी हिस्सा · Netflix\n3. Mickey: Esqueceram de Mim · Disney+\n4. Ace Ventura 2: Um Maluco na África · Netflix\n5. O Tarô da Morte · Netflix\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/reel-c44fbc1890.mp4"
+ },
+ {
+  "quando": "2026-11-29T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "O Verão Que Mudou Minha…",
+   "option_b": "दृश्यम: आखिरी हिस्सा",
+   "option_c": "Mickey: Esqueceram de Mim",
+   "option_d": "Ace Ventura 2: Um Maluco…"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-11-29T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Disney+: Mickey: Esqueceram de Mim (2026)\nAnimação, Família\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Disney+",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/alerta_3-d6c039e3c9.jpg"
+ },
+ {
+  "quando": "2026-11-29T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu do Prime Video: Matéria Escura (2024)\n⭐ 7,8 · Sci-Fi & Fantasy, Drama\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-11-29/saiu_1-73402b0fa6.jpg"
+ },
+ {
+  "quando": "2026-11-29T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "💬 Deixa aqui uma dica pra galera: qual filme você assistiu e acha que vale a pena todo mundo ver? 🍿",
+  "topico": "Filmes"
+ }
+]
