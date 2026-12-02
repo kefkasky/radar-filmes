@@ -1,34 +1,5 @@
 [
  {
-  "quando": "2026-12-02T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Sétimo Sentido · Globoplay\n2. Abominável · Netflix\n3. O Clube de Leitura de Jane Austen · Netflix\n4. Foxcatcher: Uma História Que Chocou o Mundo · Netflix\n5. Celeste e Jesse Para Sempre · Netflix\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/resumo-b38cab5a95.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/alerta_1-3c9db31f85.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/alerta_2-204f2e2922.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/alerta_3-9861b729ae.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/extra_1-15a6174f6b.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/extra_2-94a186dc9f.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/saiu_1-5467338983.jpg"
-  ]
- },
- {
-  "quando": "2026-12-02T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova no Globoplay: Sétimo Sentido (1982)\nSoap, Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Globoplay",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/alerta_1-3c9db31f85.jpg"
- },
- {
-  "quando": "2026-12-02T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: Abominável (2019)\n⭐ 7,4 · Família, Animação\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-02/alerta_2-204f2e2922.jpg"
- },
- {
   "quando": "2026-12-02T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
