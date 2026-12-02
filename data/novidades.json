@@ -1,90 +1,4 @@
 {
- "2026-11-24": [
-  {
-   "t": "Yellowjackets",
-   "a": "2021",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 76.6,
-   "tipo": "tv",
-   "chave": "tv:117488",
-   "n": 7.4,
-   "v": 1086
-  },
-  {
-   "t": "Correndo para o Natal",
-   "a": "2026",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 46.3,
-   "tipo": "movie",
-   "chave": "movie:1611767",
-   "n": 6.3,
-   "v": 28
-  },
-  {
-   "t": "Crimes Graves",
-   "a": "2012",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 39.8,
-   "tipo": "tv",
-   "chave": "tv:39483",
-   "n": 7.4,
-   "v": 217
-  },
-  {
-   "t": "Horimiya: The Missing Pieces",
-   "a": "2023",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 14.1,
-   "tipo": "tv",
-   "chave": "tv:228663",
-   "n": 7.7,
-   "v": 81
-  },
-  {
-   "t": "Tyler Perry's Zatima",
-   "a": "2022",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 8.2,
-   "tipo": "tv",
-   "chave": "tv:210805",
-   "n": 7.9,
-   "v": 46
-  },
-  {
-   "t": "Dinheiro Fácil",
-   "a": "2023",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 5.8,
-   "tipo": "movie",
-   "chave": "movie:792293",
-   "n": 6.7,
-   "v": 896
-  },
-  {
-   "t": "Rastreado",
-   "a": "2025",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 3.8,
-   "tipo": "movie",
-   "chave": "movie:1371151",
-   "n": 6.5,
-   "v": 148
-  }
- ],
  "2026-11-25": [
   {
    "t": "Weeds",
@@ -575,6 +489,68 @@
    "chave": "movie:455043",
    "n": 6.3,
    "v": 107
+  }
+ ],
+ "2026-12-02": [
+  {
+   "t": "Sétimo Sentido",
+   "a": "1982",
+   "plataformas": [
+    "Globoplay"
+   ],
+   "p": 22.3,
+   "tipo": "tv",
+   "chave": "tv:227045",
+   "n": 9.0,
+   "v": 6
+  },
+  {
+   "t": "Abominável",
+   "a": "2019",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 5.5,
+   "tipo": "movie",
+   "chave": "movie:431580",
+   "n": 7.4,
+   "v": 2278
+  },
+  {
+   "t": "O Clube de Leitura de Jane Austen",
+   "a": "2007",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 4.5,
+   "tipo": "movie",
+   "chave": "movie:5951",
+   "n": 6.5,
+   "v": 417
+  },
+  {
+   "t": "Foxcatcher: Uma História Que Chocou o Mundo",
+   "a": "2014",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 3.6,
+   "tipo": "movie",
+   "chave": "movie:87492",
+   "n": 6.7,
+   "v": 2584
+  },
+  {
+   "t": "Celeste e Jesse Para Sempre",
+   "a": "2012",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 2.4,
+   "tipo": "movie",
+   "chave": "movie:84184",
+   "n": 6.4,
+   "v": 522
   }
  ]
 }
