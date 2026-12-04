@@ -1,1 +1,79 @@
-[]
+[
+ {
+  "quando": "2026-12-04T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "carrossel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Missão Resgate de Natal · Prime Video\n2. Um Sonho de Férias · Netflix\n3. Orgulho e Preconceito · Netflix\n4. Perigosa Obsessão · Globoplay\n5. O Amor Não Tira Férias · Netflix\n6. Secrets · Netflix\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/resumo-1ddc0f11e4.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_1-a6638291d7.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_2-25d2738b88.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_3-8812988112.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/extra_1-14de26323b.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/extra_2-51147975b6.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/extra_3-1babe9364b.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/extra_4-e420d78920.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/extra_5-c7b0352556.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/saiu_1-22cbe9398b.jpg"
+  ]
+ },
+ {
+  "quando": "2026-12-04T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Prime Video: Missão Resgate de Natal (2026)\n⭐ 6,2 · Família, Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_1-a6638291d7.jpg"
+ },
+ {
+  "quando": "2026-12-04T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: Um Sonho de Férias (2026)\n⭐ 7,1 · Romance, Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_2-25d2738b88.jpg"
+ },
+ {
+  "quando": "2026-12-04T12:20:00-03:00",
+  "tipo": "previa_indicacao",
+  "texto": "🎖️ Hoje às 18h tem indicação: um filme de guerra baseado em fatos reais, direto do streaming.\n\nSai aqui e no Insta @radardatela 👀",
+  "topico": "Filmes"
+ },
+ {
+  "quando": "2026-12-04T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Missão Resgate de Natal · Prime Video\n2. Um Sonho de Férias · Netflix\n3. Orgulho e Preconceito · Netflix\n4. Perigosa Obsessão · Globoplay\n5. O Amor Não Tira Férias · Netflix\n6. Secrets · Netflix\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/reel-c0a9410cfc.mp4"
+ },
+ {
+  "quando": "2026-12-04T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "Missão Resgate de Natal",
+   "option_b": "Um Sonho de Férias",
+   "option_c": "Orgulho e Preconceito",
+   "option_d": "Perigosa Obsessão"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-12-04T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova na Netflix: Orgulho e Preconceito (2026)\nDrama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/alerta_3-8812988112.jpg"
+ },
+ {
+  "quando": "2026-12-04T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu da Netflix: Berserk (1997)\n⭐ 8,5 · Action & Adventure, Sci-Fi & Fantasy\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-04/saiu_1-22cbe9398b.jpg"
+ },
+ {
+  "quando": "2026-12-04T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "🎞️ Aquele filme que você assistiu e ficou pensando dias depois. Indica aqui pra galera 👇",
+  "topico": "Filmes"
+ }
+]
