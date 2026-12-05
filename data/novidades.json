@@ -1,126 +1,4 @@
 {
- "2026-11-27": [
-  {
-   "t": "Fool Night",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 34.7,
-   "tipo": "tv",
-   "chave": "tv:326247",
-   "n": 8.7,
-   "v": 3
-  },
-  {
-   "t": "Pronto-Socorro",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 17.0,
-   "tipo": "tv",
-   "chave": "tv:338930",
-   "n": 8.1,
-   "v": 4
-  },
-  {
-   "t": "Toos: Um Sequestro Entre os Van der Valk",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 14.5,
-   "tipo": "tv",
-   "chave": "tv:302837",
-   "n": 0,
-   "v": 0
-  },
-  {
-   "t": "Sorria",
-   "a": "2022",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 13.1,
-   "tipo": "movie",
-   "chave": "movie:882598",
-   "n": 6.7,
-   "v": 4416
-  },
-  {
-   "t": "Encontro Explosivo",
-   "a": "2010",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 6.2,
-   "tipo": "movie",
-   "chave": "movie:37834",
-   "n": 6.2,
-   "v": 5139
-  },
-  {
-   "t": "Novocaine: À Prova de Dor",
-   "a": "2025",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 6.2,
-   "tipo": "movie",
-   "chave": "movie:1195506",
-   "n": 6.7,
-   "v": 1891
-  },
-  {
-   "t": "Uma Vida de Esperança",
-   "a": "2024",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 3.8,
-   "tipo": "movie",
-   "chave": "movie:974036",
-   "n": 7.7,
-   "v": 455
-  },
-  {
-   "t": "Monte Carlo",
-   "a": "2011",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 3.8,
-   "tipo": "movie",
-   "chave": "movie:59860",
-   "n": 6.8,
-   "v": 2364
-  },
-  {
-   "t": "El Bronx",
-   "a": "2019",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 3.5,
-   "tipo": "tv",
-   "chave": "tv:86346",
-   "n": 7.6,
-   "v": 191
-  },
-  {
-   "t": "Tigerland - A Caminho da Guerra",
-   "a": "2000",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 2.2,
-   "tipo": "movie",
-   "chave": "movie:10687",
-   "n": 6.6,
-   "v": 662
-  }
- ],
  "2026-11-28": [
   {
    "t": "Homem-Aranha: Um Novo Dia",
@@ -803,6 +681,188 @@
    "chave": "movie:68734",
    "n": 7.3,
    "v": 9384
+  }
+ ],
+ "2026-12-05": [
+  {
+   "t": "Charmed: Jovens Bruxas",
+   "a": "1998",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 121.2,
+   "tipo": "tv",
+   "chave": "tv:1981",
+   "n": 8.1,
+   "v": 2636
+  },
+  {
+   "t": "The Gallerist",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 74.2,
+   "tipo": "movie",
+   "chave": "movie:1379537",
+   "n": 6.3,
+   "v": 32
+  },
+  {
+   "t": "Todo o Amor dos Nossos Corações",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 49.1,
+   "tipo": "tv",
+   "chave": "tv:233732",
+   "n": 8.8,
+   "v": 6
+  },
+  {
+   "t": "La La Land: Cantando Estações",
+   "a": "2016",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 25.3,
+   "tipo": "movie",
+   "chave": "movie:313369",
+   "n": 7.9,
+   "v": 18835
+  },
+  {
+   "t": "Meu Malvado Favorito 2",
+   "a": "2013",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 24.6,
+   "tipo": "movie",
+   "chave": "movie:93456",
+   "n": 7.0,
+   "v": 12427
+  },
+  {
+   "t": "O Diário de um Banana no Natal: Apertem os Cintos",
+   "a": "2026",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 19.0,
+   "tipo": "movie",
+   "chave": "movie:1519780",
+   "n": 5.6,
+   "v": 5
+  },
+  {
+   "t": "Meu Malvado Favorito",
+   "a": "2010",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 18.8,
+   "tipo": "movie",
+   "chave": "movie:20352",
+   "n": 7.3,
+   "v": 16651
+  },
+  {
+   "t": "Corredora: A Rena que Mudou o Natal",
+   "a": "2026",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 14.9,
+   "tipo": "movie",
+   "chave": "movie:1817736",
+   "n": 5.8,
+   "v": 6
+  },
+  {
+   "t": "Birdman ou (A Inesperada Virtude da Ignorância)",
+   "a": "2014",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 14.0,
+   "tipo": "movie",
+   "chave": "movie:194662",
+   "n": 7.4,
+   "v": 14076
+  },
+  {
+   "t": "Minority Report: A Nova Lei",
+   "a": "2002",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 13.7,
+   "tipo": "movie",
+   "chave": "movie:180",
+   "n": 7.4,
+   "v": 10200
+  },
+  {
+   "t": "Meu Malvado Favorito 3",
+   "a": "2017",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 10.8,
+   "tipo": "movie",
+   "chave": "movie:324852",
+   "n": 6.5,
+   "v": 7912
+  },
+  {
+   "t": "Minions",
+   "a": "2015",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 8.1,
+   "tipo": "movie",
+   "chave": "movie:211672",
+   "n": 6.4,
+   "v": 11475
+  },
+  {
+   "t": "Pai em Dose Dupla",
+   "a": "2015",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 7.2,
+   "tipo": "movie",
+   "chave": "movie:274167",
+   "n": 6.3,
+   "v": 3573
+  },
+  {
+   "t": "Pai em Dose Dupla 2",
+   "a": "2017",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 6.9,
+   "tipo": "movie",
+   "chave": "movie:419680",
+   "n": 6.3,
+   "v": 2844
+  },
+  {
+   "t": "Tá Dando Onda",
+   "a": "2007",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 6.8,
+   "tipo": "movie",
+   "chave": "movie:9408",
+   "n": 6.5,
+   "v": 2890
   }
  ]
 }
