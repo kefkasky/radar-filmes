@@ -1,50 +1,5 @@
 [
  {
-  "quando": "2026-12-05T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Charmed: Jovens Bruxas · Disney+\n2. The Gallerist · Netflix\n3. Todo o Amor dos Nossos Corações · Netflix\n4. La La Land: Cantando Estações · Prime Video\n5. Meu Malvado Favorito 2 · Disney+\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/resumo-44f3114a34.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_1-53382a2595.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_2-3b8ff1a139.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_3-3451d81b4d.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/extra_1-fc9de3f524.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/extra_2-d8fb30d962.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/extra_3-2c2a689a6b.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/extra_4-4799d2b5c0.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/extra_5-3d38c14aff.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/saiu_1-aed616f97a.jpg"
-  ]
- },
- {
-  "quando": "2026-12-05T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova no Disney+: Charmed: Jovens Bruxas (1998)\n⭐ 8,1 · Comédia, Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Disney+",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_1-53382a2595.jpg"
- },
- {
-  "quando": "2026-12-05T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: The Gallerist (2026)\n⭐ 6,3 · Comédia, Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_2-3b8ff1a139.jpg"
- },
- {
-  "quando": "2026-12-05T12:20:00-03:00",
-  "tipo": "previa_indicacao",
-  "texto": "💘 Hoje às 18h tem indicação de sábado: um romance pra ver a dois.\n\nSai aqui e no Insta @radardatela 👀",
-  "topico": "Filmes"
- },
- {
-  "quando": "2026-12-05T19:00:00-03:00",
-  "rede": "instagram",
-  "tipo": "reel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Charmed: Jovens Bruxas · Disney+\n2. The Gallerist · Netflix\n3. Todo o Amor dos Nossos Corações · Netflix\n4. La La Land: Cantando Estações · Prime Video\n5. Meu Malvado Favorito 2 · Disney+\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/reel-cc946082c3.mp4"
- },
- {
   "quando": "2026-12-05T19:00:00-03:00",
   "tipo": "enquete",
   "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
@@ -54,21 +9,8 @@
    "option_c": "Todo o Amor dos Nossos C…",
    "option_d": "La La Land: Cantando Est…"
   },
-  "topico": "Streaming"
- },
- {
-  "quando": "2026-12-05T19:00:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova na Netflix: Todo o Amor dos Nossos Corações (2026)\nDrama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/alerta_3-3451d81b4d.jpg"
- },
- {
-  "quando": "2026-12-05T19:00:00-03:00",
-  "tipo": "saiu",
-  "texto": "👋 Saiu da Netflix: Caçadores de Trolls (2016)\n⭐ 8,4 · Família, Animação\n\nQuem viu, viu. Vai fazer falta? 💔",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-05/saiu_1-aed616f97a.jpg"
+  "topico": "Streaming",
+  "tentativas": 1
  },
  {
   "quando": "2026-12-05T21:00:00-03:00",
