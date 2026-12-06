@@ -1,15 +1,1 @@
-[
- {
-  "quando": "2026-12-05T19:00:00-03:00",
-  "tipo": "enquete",
-  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
-  "poll": {
-   "option_a": "Charmed: Jovens Bruxas",
-   "option_b": "The Gallerist",
-   "option_c": "Todo o Amor dos Nossos C…",
-   "option_d": "La La Land: Cantando Est…"
-  },
-  "topico": "Streaming",
-  "tentativas": 2
- }
-]
+[]
