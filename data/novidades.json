@@ -1,78 +1,4 @@
 {
- "2026-11-29": [
-  {
-   "t": "O Verão Que Mudou Minha Vida",
-   "a": "2022",
-   "plataformas": [
-    "Globoplay"
-   ],
-   "p": 855.9,
-   "tipo": "tv",
-   "chave": "tv:194766",
-   "n": 8.0,
-   "v": 1168
-  },
-  {
-   "t": "दृश्यम: आखिरी हिस्सा",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 37.3,
-   "tipo": "movie",
-   "chave": "movie:1269325",
-   "n": 7.9,
-   "v": 18
-  },
-  {
-   "t": "Mickey: Esqueceram de Mim",
-   "a": "2026",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 15.7,
-   "tipo": "movie",
-   "chave": "movie:1715686",
-   "n": 8.0,
-   "v": 2
-  },
-  {
-   "t": "Ace Ventura 2: Um Maluco na África",
-   "a": "1995",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 6.0,
-   "tipo": "movie",
-   "chave": "movie:9273",
-   "n": 6.3,
-   "v": 4802
-  },
-  {
-   "t": "O Tarô da Morte",
-   "a": "2024",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 5.9,
-   "tipo": "movie",
-   "chave": "movie:719221",
-   "n": 6.3,
-   "v": 1496
-  },
-  {
-   "t": "Fire Island: Orgulho & Sedução",
-   "a": "2022",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 2.9,
-   "tipo": "movie",
-   "chave": "movie:846250",
-   "n": 6.9,
-   "v": 311
-  }
- ],
  "2026-11-30": [
   {
    "t": "Um Desejo de Natal em Walt Disney World",
@@ -839,6 +765,116 @@
    "chave": "movie:670428",
    "n": 6.0,
    "v": 473
+  }
+ ],
+ "2026-12-07": [
+  {
+   "t": "Scene",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 189.9,
+   "tipo": "movie",
+   "chave": "movie:1402181",
+   "n": 7.7,
+   "v": 32
+  },
+  {
+   "t": "The Tudors",
+   "a": "2007",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 48.9,
+   "tipo": "tv",
+   "chave": "tv:2942",
+   "n": 7.8,
+   "v": 885
+  },
+  {
+   "t": "Anônimo",
+   "a": "2021",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 19.1,
+   "tipo": "movie",
+   "chave": "movie:615457",
+   "n": 7.8,
+   "v": 9004
+  },
+  {
+   "t": "らんまん",
+   "a": "2023",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 18.7,
+   "tipo": "tv",
+   "chave": "tv:222365",
+   "n": 7.8,
+   "v": 4
+  },
+  {
+   "t": "Se Meu Apartamento Falasse",
+   "a": "1960",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 9.8,
+   "tipo": "movie",
+   "chave": "movie:284",
+   "n": 8.2,
+   "v": 2867
+  },
+  {
+   "t": "Operação Overlord",
+   "a": "2018",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 7.1,
+   "tipo": "movie",
+   "chave": "movie:438799",
+   "n": 6.7,
+   "v": 3304
+  },
+  {
+   "t": "Pai a Gente Só Tem Um 3",
+   "a": "2022",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 1.6,
+   "tipo": "movie",
+   "chave": "movie:975120",
+   "n": 7.5,
+   "v": 275
+  },
+  {
+   "t": "Pai a Gente Só Tem Um",
+   "a": "2019",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 1.5,
+   "tipo": "movie",
+   "chave": "movie:587272",
+   "n": 7.7,
+   "v": 777
+  },
+  {
+   "t": "Pai a Gente Só Tem Um 2: Uma Sogra no Ninho",
+   "a": "2020",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 1.4,
+   "tipo": "movie",
+   "chave": "movie:668742",
+   "n": 7.5,
+   "v": 579
   }
  ]
 }
