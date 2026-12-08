@@ -1,42 +1,4 @@
 {
- "2026-11-30": [
-  {
-   "t": "Um Desejo de Natal em Walt Disney World",
-   "a": "2026",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 12.7,
-   "tipo": "movie",
-   "chave": "movie:1594516",
-   "n": 7.7,
-   "v": 6
-  },
-  {
-   "t": "O Natal dos Amigos Indiscretos",
-   "a": "2013",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 4.6,
-   "tipo": "movie",
-   "chave": "movie:146304",
-   "n": 6.5,
-   "v": 294
-  },
-  {
-   "t": "Deus da Guerra",
-   "a": "2017",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 2.3,
-   "tipo": "movie",
-   "chave": "movie:455043",
-   "n": 6.3,
-   "v": 107
-  }
- ],
  "2026-12-02": [
   {
    "t": "Sétimo Sentido",
@@ -875,6 +837,68 @@
    "chave": "movie:668742",
    "n": 7.5,
    "v": 579
+  }
+ ],
+ "2026-12-08": [
+  {
+   "t": "Melodia de Amor",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 26.0,
+   "tipo": "tv",
+   "chave": "tv:274660",
+   "n": 6.3,
+   "v": 3
+  },
+  {
+   "t": "Presente",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 21.1,
+   "tipo": "tv",
+   "chave": "tv:302987",
+   "n": 2.0,
+   "v": 1
+  },
+  {
+   "t": "ごちそうさん",
+   "a": "2013",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 17.8,
+   "tipo": "tv",
+   "chave": "tv:68791",
+   "n": 8.7,
+   "v": 6
+  },
+  {
+   "t": "ブギウギ",
+   "a": "2023",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 16.3,
+   "tipo": "tv",
+   "chave": "tv:233371",
+   "n": 8.0,
+   "v": 2
+  },
+  {
+   "t": "Professor Peso Pesado",
+   "a": "2012",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 6.0,
+   "tipo": "movie",
+   "chave": "movie:87826",
+   "n": 6.2,
+   "v": 1657
   }
  ]
 }
