@@ -1,66 +1,4 @@
 {
- "2026-12-02": [
-  {
-   "t": "Sétimo Sentido",
-   "a": "1982",
-   "plataformas": [
-    "Globoplay"
-   ],
-   "p": 22.3,
-   "tipo": "tv",
-   "chave": "tv:227045",
-   "n": 9.0,
-   "v": 6
-  },
-  {
-   "t": "Abominável",
-   "a": "2019",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 5.5,
-   "tipo": "movie",
-   "chave": "movie:431580",
-   "n": 7.4,
-   "v": 2278
-  },
-  {
-   "t": "O Clube de Leitura de Jane Austen",
-   "a": "2007",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 4.5,
-   "tipo": "movie",
-   "chave": "movie:5951",
-   "n": 6.5,
-   "v": 417
-  },
-  {
-   "t": "Foxcatcher: Uma História Que Chocou o Mundo",
-   "a": "2014",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 3.6,
-   "tipo": "movie",
-   "chave": "movie:87492",
-   "n": 6.7,
-   "v": 2584
-  },
-  {
-   "t": "Celeste e Jesse Para Sempre",
-   "a": "2012",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 2.4,
-   "tipo": "movie",
-   "chave": "movie:84184",
-   "n": 6.4,
-   "v": 522
-  }
- ],
  "2026-12-03": [
   {
    "t": "Trinity",
@@ -899,6 +837,44 @@
    "chave": "movie:87826",
    "n": 6.2,
    "v": 1657
+  }
+ ],
+ "2026-12-09": [
+  {
+   "t": "Luz em Dias de Chuva",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 27.2,
+   "tipo": "tv",
+   "chave": "tv:307853",
+   "n": 8.6,
+   "v": 27
+  },
+  {
+   "t": "Amor Proibido",
+   "a": "2008",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 20.1,
+   "tipo": "tv",
+   "chave": "tv:17635",
+   "n": 6.8,
+   "v": 65
+  },
+  {
+   "t": "Reality: A Grande Ilusão",
+   "a": "2012",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 0.9,
+   "tipo": "movie",
+   "chave": "movie:103758",
+   "n": 7.1,
+   "v": 357
   }
  ]
 }
