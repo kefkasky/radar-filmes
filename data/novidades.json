@@ -1,186 +1,4 @@
 {
- "2026-12-03": [
-  {
-   "t": "Trinity",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 100.2,
-   "tipo": "tv",
-   "chave": "tv:294607",
-   "n": 5.7,
-   "v": 29
-  },
-  {
-   "t": "S.O.S. Malibu",
-   "a": "1989",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 87.2,
-   "tipo": "tv",
-   "chave": "tv:4386",
-   "n": 6.0,
-   "v": 585
-  },
-  {
-   "t": "Jogos Vorazes: Em Chamas",
-   "a": "2013",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 57.0,
-   "tipo": "movie",
-   "chave": "movie:101299",
-   "n": 7.4,
-   "v": 19199
-  },
-  {
-   "t": "Power",
-   "a": "2014",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 53.5,
-   "tipo": "tv",
-   "chave": "tv:54650",
-   "n": 7.7,
-   "v": 1325
-  },
-  {
-   "t": "Ruptura",
-   "a": "2022",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 49.8,
-   "tipo": "tv",
-   "chave": "tv:95396",
-   "n": 8.4,
-   "v": 3183
-  },
-  {
-   "t": "Jogos Vorazes: A Esperança - Parte 1",
-   "a": "2014",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 49.4,
-   "tipo": "movie",
-   "chave": "movie:131631",
-   "n": 6.8,
-   "v": 17359
-  },
-  {
-   "t": "Belíssima",
-   "a": "2005",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 38.2,
-   "tipo": "tv",
-   "chave": "tv:42886",
-   "n": 5.4,
-   "v": 17
-  },
-  {
-   "t": "See",
-   "a": "2019",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 32.2,
-   "tipo": "tv",
-   "chave": "tv:80752",
-   "n": 8.1,
-   "v": 2992
-  },
-  {
-   "t": "Jogos Vorazes: A Esperança - O Final",
-   "a": "2015",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 31.8,
-   "tipo": "movie",
-   "chave": "movie:131634",
-   "n": 6.9,
-   "v": 13887
-  },
-  {
-   "t": "Muñeca Brava",
-   "a": "1998",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 29.9,
-   "tipo": "tv",
-   "chave": "tv:16135",
-   "n": 7.5,
-   "v": 83
-  },
-  {
-   "t": "Black Sails",
-   "a": "2014",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 29.6,
-   "tipo": "tv",
-   "chave": "tv:47665",
-   "n": 7.6,
-   "v": 1562
-  },
-  {
-   "t": "Tropicaliente",
-   "a": "1994",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 25.5,
-   "tipo": "tv",
-   "chave": "tv:41815",
-   "n": 6.9,
-   "v": 8
-  },
-  {
-   "t": "O Cravo e a Rosa",
-   "a": "2000",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 25.4,
-   "tipo": "tv",
-   "chave": "tv:8361",
-   "n": 7.5,
-   "v": 30
-  },
-  {
-   "t": "Pluribus",
-   "a": "2025",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 24.2,
-   "tipo": "tv",
-   "chave": "tv:225171",
-   "n": 7.9,
-   "v": 1245
-  },
-  {
-   "t": "12 Homens e uma Sentença",
-   "a": "1957",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 23.1,
-   "tipo": "movie",
-   "chave": "movie:389",
-   "n": 8.6,
-   "v": 10661
-  }
- ],
  "2026-12-04": [
   {
    "t": "Missão Resgate de Natal",
@@ -875,6 +693,116 @@
    "chave": "movie:103758",
    "n": 7.1,
    "v": 357
+  }
+ ],
+ "2026-12-10": [
+  {
+   "t": "Rebelião",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 26.7,
+   "tipo": "tv",
+   "chave": "tv:338215",
+   "n": 6.4,
+   "v": 7
+  },
+  {
+   "t": "Rauls",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 22.6,
+   "tipo": "tv",
+   "chave": "tv:336108",
+   "n": 2.0,
+   "v": 3
+  },
+  {
+   "t": "Os Profes",
+   "a": "2019",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 13.5,
+   "tipo": "tv",
+   "chave": "tv:81924",
+   "n": 6.3,
+   "v": 46
+  },
+  {
+   "t": "NCIS: New York",
+   "a": "2026",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 13.5,
+   "tipo": "tv",
+   "chave": "tv:319800",
+   "n": 6.2,
+   "v": 15
+  },
+  {
+   "t": "Um Parto de Viagem",
+   "a": "2010",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 8.8,
+   "tipo": "movie",
+   "chave": "movie:41733",
+   "n": 6.4,
+   "v": 6094
+  },
+  {
+   "t": "O Albergue",
+   "a": "2006",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 6.2,
+   "tipo": "movie",
+   "chave": "movie:1690",
+   "n": 6.0,
+   "v": 4180
+  },
+  {
+   "t": "Sexo, Drogas e Jingle Bells",
+   "a": "2015",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 6.2,
+   "tipo": "movie",
+   "chave": "movie:296100",
+   "n": 6.1,
+   "v": 1916
+  },
+  {
+   "t": "O Ano que Vivemos em Perigo",
+   "a": "1982",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 2.8,
+   "tipo": "movie",
+   "chave": "movie:11541",
+   "n": 6.7,
+   "v": 383
+  },
+  {
+   "t": "Amor.com",
+   "a": "2017",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 1.1,
+   "tipo": "movie",
+   "chave": "movie:448763",
+   "n": 6.7,
+   "v": 127
   }
  ]
 }

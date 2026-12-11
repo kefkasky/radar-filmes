@@ -1,1 +1,73 @@
-[]
+[
+ {
+  "quando": "2026-12-10T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "carrossel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Rebelião · Netflix\n2. Rauls · Netflix\n3. Os Profes · Netflix\n4. NCIS: New York · Paramount+\n5. Um Parto de Viagem · HBO Max\n6. O Albergue · HBO Max\n7. Sexo, Drogas e Jingle Bells · HBO Max\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/resumo-bc6c59a679.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_1-4b9111e77a.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_2-a576ee6fbd.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_3-6ace199d26.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/extra_1-9cdfdbd68b.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/extra_2-ac3d046fab.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/extra_3-d29b902e5f.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/extra_4-0c17e1eca2.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/extra_5-77a93b0b57.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/saiu_1-4facaa7619.jpg"
+  ]
+ },
+ {
+  "quando": "2026-12-10T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova na Netflix: Rebelião (2026)\nDrama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_1-4b9111e77a.jpg"
+ },
+ {
+  "quando": "2026-12-10T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova na Netflix: Rauls (2026)\nDrama, Crime\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_2-a576ee6fbd.jpg"
+ },
+ {
+  "quando": "2026-12-10T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Rebelião · Netflix\n2. Rauls · Netflix\n3. Os Profes · Netflix\n4. NCIS: New York · Paramount+\n5. Um Parto de Viagem · HBO Max\n6. O Albergue · HBO Max\n7. Sexo, Drogas e Jingle Bells · HBO Max\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/reel-169b986559.mp4"
+ },
+ {
+  "quando": "2026-12-10T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "Rebelião",
+   "option_b": "Rauls",
+   "option_c": "Os Profes",
+   "option_d": "NCIS: New York"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-12-10T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova na Netflix: Os Profes (2019)\n⭐ 6,3 · Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/alerta_3-6ace199d26.jpg"
+ },
+ {
+  "quando": "2026-12-10T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu do Globoplay: Um Maluco no Pedaço (1990)\n⭐ 7,9 · Comédia, Família\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "Globoplay",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-10/saiu_1-4facaa7619.jpg"
+ },
+ {
+  "quando": "2026-12-10T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "💡 Dica de ouro: um filme que pouca gente conhece mas que vale muito a pena. Qual é o seu? 👇",
+  "topico": "Filmes"
+ }
+]
