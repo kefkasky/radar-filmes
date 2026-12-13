@@ -1,1 +1,79 @@
-[]
+[
+ {
+  "quando": "2026-12-12T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "carrossel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Dia Ruim · Netflix\n2. O Espetáculo Vai Começar · Netflix\n3. Em Nome de Outro · Netflix\n4. Batman: A Queda do Morcego - Parte 1 · HBO Max\n5. Da Magia à Sedução: Feitiço de Amor · HBO Max\n6. Akira · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/resumo-91c3c12922.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_1-9961add747.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_2-f7a31b2a4e.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_3-a5b9200c74.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/extra_1-a97ac1a25f.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/extra_2-d23c020a7e.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/extra_3-8300509209.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/extra_4-244697a862.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/extra_5-8453ceba66.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/saiu_1-d7e6bf5287.jpg"
+  ]
+ },
+ {
+  "quando": "2026-12-12T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: Dia Ruim (2026)\n⭐ 6,5 · Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_1-9961add747.jpg"
+ },
+ {
+  "quando": "2026-12-12T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Série nova na Netflix: O Espetáculo Vai Começar (2026)\nDrama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_2-f7a31b2a4e.jpg"
+ },
+ {
+  "quando": "2026-12-12T12:20:00-03:00",
+  "tipo": "previa_indicacao",
+  "texto": "💘 Hoje às 18h tem indicação de sábado: um romance pra ver a dois.\n\nSai aqui e no Insta @radardatela 👀",
+  "topico": "Filmes"
+ },
+ {
+  "quando": "2026-12-12T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Dia Ruim · Netflix\n2. O Espetáculo Vai Começar · Netflix\n3. Em Nome de Outro · Netflix\n4. Batman: A Queda do Morcego - Parte 1 · HBO Max\n5. Da Magia à Sedução: Feitiço de Amor · HBO Max\n6. Akira · Prime Video\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/reel-1ce76167b6.mp4"
+ },
+ {
+  "quando": "2026-12-12T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "Dia Ruim",
+   "option_b": "O Espetáculo Vai Começar",
+   "option_c": "Em Nome de Outro",
+   "option_d": "Batman: A Queda do Morce…"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-12-12T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: Em Nome de Outro (2026)\n⭐ 8,4 · Mistério, Thriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/alerta_3-a5b9200c74.jpg"
+ },
+ {
+  "quando": "2026-12-12T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu da HBO Max: Efeitos Colaterais (2025)\n⭐ 8,5 · Animação, Drama\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "HBO Max",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-12/saiu_1-d7e6bf5287.jpg"
+ },
+ {
+  "quando": "2026-12-12T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "🛋️ Plano pra hoje à noite: deixa a sua indicação de filme que vale o play 👇",
+  "topico": "Filmes"
+ }
+]

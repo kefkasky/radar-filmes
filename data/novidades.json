@@ -1,186 +1,4 @@
 {
- "2026-12-05": [
-  {
-   "t": "Charmed: Jovens Bruxas",
-   "a": "1998",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 121.2,
-   "tipo": "tv",
-   "chave": "tv:1981",
-   "n": 8.1,
-   "v": 2636
-  },
-  {
-   "t": "The Gallerist",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 74.2,
-   "tipo": "movie",
-   "chave": "movie:1379537",
-   "n": 6.3,
-   "v": 32
-  },
-  {
-   "t": "Todo o Amor dos Nossos Corações",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 49.1,
-   "tipo": "tv",
-   "chave": "tv:233732",
-   "n": 8.8,
-   "v": 6
-  },
-  {
-   "t": "La La Land: Cantando Estações",
-   "a": "2016",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 25.3,
-   "tipo": "movie",
-   "chave": "movie:313369",
-   "n": 7.9,
-   "v": 18835
-  },
-  {
-   "t": "Meu Malvado Favorito 2",
-   "a": "2013",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 24.6,
-   "tipo": "movie",
-   "chave": "movie:93456",
-   "n": 7.0,
-   "v": 12427
-  },
-  {
-   "t": "O Diário de um Banana no Natal: Apertem os Cintos",
-   "a": "2026",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 19.0,
-   "tipo": "movie",
-   "chave": "movie:1519780",
-   "n": 5.6,
-   "v": 5
-  },
-  {
-   "t": "Meu Malvado Favorito",
-   "a": "2010",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 18.8,
-   "tipo": "movie",
-   "chave": "movie:20352",
-   "n": 7.3,
-   "v": 16651
-  },
-  {
-   "t": "Corredora: A Rena que Mudou o Natal",
-   "a": "2026",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 14.9,
-   "tipo": "movie",
-   "chave": "movie:1817736",
-   "n": 5.8,
-   "v": 6
-  },
-  {
-   "t": "Birdman ou (A Inesperada Virtude da Ignorância)",
-   "a": "2014",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 14.0,
-   "tipo": "movie",
-   "chave": "movie:194662",
-   "n": 7.4,
-   "v": 14076
-  },
-  {
-   "t": "Minority Report: A Nova Lei",
-   "a": "2002",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 13.7,
-   "tipo": "movie",
-   "chave": "movie:180",
-   "n": 7.4,
-   "v": 10200
-  },
-  {
-   "t": "Meu Malvado Favorito 3",
-   "a": "2017",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 10.8,
-   "tipo": "movie",
-   "chave": "movie:324852",
-   "n": 6.5,
-   "v": 7912
-  },
-  {
-   "t": "Minions",
-   "a": "2015",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 8.1,
-   "tipo": "movie",
-   "chave": "movie:211672",
-   "n": 6.4,
-   "v": 11475
-  },
-  {
-   "t": "Pai em Dose Dupla",
-   "a": "2015",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 7.2,
-   "tipo": "movie",
-   "chave": "movie:274167",
-   "n": 6.3,
-   "v": 3573
-  },
-  {
-   "t": "Pai em Dose Dupla 2",
-   "a": "2017",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 6.9,
-   "tipo": "movie",
-   "chave": "movie:419680",
-   "n": 6.3,
-   "v": 2844
-  },
-  {
-   "t": "Tá Dando Onda",
-   "a": "2007",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 6.8,
-   "tipo": "movie",
-   "chave": "movie:9408",
-   "n": 6.5,
-   "v": 2890
-  }
- ],
  "2026-12-06": [
   {
    "t": "Ponto Sem Retorno",
@@ -791,6 +609,188 @@
    "chave": "movie:63375",
    "n": 6.4,
    "v": 139
+  }
+ ],
+ "2026-12-12": [
+  {
+   "t": "Dia Ruim",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 97.4,
+   "tipo": "movie",
+   "chave": "movie:1515392",
+   "n": 6.5,
+   "v": 70
+  },
+  {
+   "t": "O Espetáculo Vai Começar",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 45.3,
+   "tipo": "tv",
+   "chave": "tv:256726",
+   "n": 7.2,
+   "v": 5
+  },
+  {
+   "t": "Em Nome de Outro",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 41.1,
+   "tipo": "movie",
+   "chave": "movie:1623160",
+   "n": 8.4,
+   "v": 40
+  },
+  {
+   "t": "Batman: A Queda do Morcego - Parte 1",
+   "a": "2026",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 24.7,
+   "tipo": "movie",
+   "chave": "movie:1560520",
+   "n": 9.0,
+   "v": 536
+  },
+  {
+   "t": "Da Magia à Sedução: Feitiço de Amor",
+   "a": "2026",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 19.7,
+   "tipo": "movie",
+   "chave": "movie:1302904",
+   "n": 7.1,
+   "v": 448
+  },
+  {
+   "t": "Akira",
+   "a": "1988",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 16.1,
+   "tipo": "movie",
+   "chave": "movie:149",
+   "n": 7.9,
+   "v": 5185
+  },
+  {
+   "t": "ഭൗമ",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 15.7,
+   "tipo": "movie",
+   "chave": "movie:1733518",
+   "n": 6.8,
+   "v": 5
+  },
+  {
+   "t": "Garfield",
+   "a": "2026",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 14.3,
+   "tipo": "tv",
+   "chave": "tv:255834",
+   "n": 10.0,
+   "v": 1
+  },
+  {
+   "t": "Patrulha Canina: O Filme",
+   "a": "2021",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 14.2,
+   "tipo": "movie",
+   "chave": "movie:675445",
+   "n": 7.3,
+   "v": 1311
+  },
+  {
+   "t": "Code Lyoko",
+   "a": "2003",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 13.9,
+   "tipo": "tv",
+   "chave": "tv:4622",
+   "n": 7.6,
+   "v": 109
+  },
+  {
+   "t": "Cidade Perdida",
+   "a": "2022",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 10.7,
+   "tipo": "movie",
+   "chave": "movie:752623",
+   "n": 6.4,
+   "v": 4252
+  },
+  {
+   "t": "Em Ondas",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 10.1,
+   "tipo": "movie",
+   "chave": "movie:947502",
+   "n": 7.4,
+   "v": 43
+  },
+  {
+   "t": "Uma Segunda Chance Para Amar",
+   "a": "2019",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 9.8,
+   "tipo": "movie",
+   "chave": "movie:549053",
+   "n": 7.2,
+   "v": 2744
+  },
+  {
+   "t": "O Primeiro Homem",
+   "a": "2018",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 8.9,
+   "tipo": "movie",
+   "chave": "movie:369972",
+   "n": 7.0,
+   "v": 5932
+  },
+  {
+   "t": "Vecinos",
+   "a": "2009",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 7.6,
+   "tipo": "tv",
+   "chave": "tv:64757",
+   "n": 8.1,
+   "v": 417
   }
  ]
 }
