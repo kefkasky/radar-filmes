@@ -1,126 +1,4 @@
 {
- "2026-12-06": [
-  {
-   "t": "Ponto Sem Retorno",
-   "a": "2026",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 37.1,
-   "tipo": "movie",
-   "chave": "movie:1384216",
-   "n": 7.2,
-   "v": 1165
-  },
-  {
-   "t": "Joia Sagrada",
-   "a": "2026",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 24.4,
-   "tipo": "tv",
-   "chave": "tv:258862",
-   "n": 7.3,
-   "v": 3
-  },
-  {
-   "t": "Aniquilação",
-   "a": "2018",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 15.6,
-   "tipo": "movie",
-   "chave": "movie:300668",
-   "n": 6.5,
-   "v": 9837
-  },
-  {
-   "t": "Sexo Sem Compromisso",
-   "a": "2011",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 8.4,
-   "tipo": "movie",
-   "chave": "movie:41630",
-   "n": 6.3,
-   "v": 5149
-  },
-  {
-   "t": "De Repente uma Família",
-   "a": "2018",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 7.3,
-   "tipo": "movie",
-   "chave": "movie:491418",
-   "n": 7.5,
-   "v": 3380
-  },
-  {
-   "t": "Sobrenatural: A Última Chave",
-   "a": "2018",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 7.3,
-   "tipo": "movie",
-   "chave": "movie:406563",
-   "n": 6.3,
-   "v": 3375
-  },
-  {
-   "t": "Eclipse Mortal",
-   "a": "2000",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 5.4,
-   "tipo": "movie",
-   "chave": "movie:2787",
-   "n": 6.9,
-   "v": 5074
-  },
-  {
-   "t": "Sócias em Guerra",
-   "a": "2020",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 3.7,
-   "tipo": "movie",
-   "chave": "movie:526019",
-   "n": 6.2,
-   "v": 679
-  },
-  {
-   "t": "Eu Só Posso Imaginar 2",
-   "a": "2026",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 3.1,
-   "tipo": "movie",
-   "chave": "movie:1405769",
-   "n": 7.9,
-   "v": 57
-  },
-  {
-   "t": "Psycho Goreman",
-   "a": "2020",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 2.4,
-   "tipo": "movie",
-   "chave": "movie:670428",
-   "n": 6.0,
-   "v": 473
-  }
- ],
  "2026-12-07": [
   {
    "t": "Scene",
@@ -791,6 +669,116 @@
    "chave": "tv:64757",
    "n": 8.1,
    "v": 417
+  }
+ ],
+ "2026-12-13": [
+  {
+   "t": "12 12 12",
+   "a": "2026",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 39.6,
+   "tipo": "tv",
+   "chave": "tv:254630",
+   "n": 6.0,
+   "v": 52
+  },
+  {
+   "t": "Dia D",
+   "a": "2026",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 31.5,
+   "tipo": "movie",
+   "chave": "movie:1275779",
+   "n": 7.4,
+   "v": 4189
+  },
+  {
+   "t": "డీఎన్‌కే",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 27.3,
+   "tipo": "movie",
+   "chave": "movie:1641520",
+   "n": 7.0,
+   "v": 1
+  },
+  {
+   "t": "O Convite",
+   "a": "2026",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 26.2,
+   "tipo": "movie",
+   "chave": "movie:950028",
+   "n": 7.2,
+   "v": 1111
+  },
+  {
+   "t": "John Wick: Um Novo Dia para Matar",
+   "a": "2017",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 17.6,
+   "tipo": "movie",
+   "chave": "movie:324552",
+   "n": 7.3,
+   "v": 14963
+  },
+  {
+   "t": "John Wick - De Volta ao Jogo",
+   "a": "2014",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 15.6,
+   "tipo": "movie",
+   "chave": "movie:245891",
+   "n": 7.5,
+   "v": 21788
+  },
+  {
+   "t": "Vingadora",
+   "a": "2026",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 9.1,
+   "tipo": "movie",
+   "chave": "movie:1383731",
+   "n": 8.4,
+   "v": 653
+  },
+  {
+   "t": "Um Segredo Mágico",
+   "a": "2025",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 1.9,
+   "tipo": "movie",
+   "chave": "movie:1358305",
+   "n": 8.5,
+   "v": 67
+  },
+  {
+   "t": "Estranha Fascinação",
+   "a": "1947",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 1.3,
+   "tipo": "movie",
+   "chave": "movie:27035",
+   "n": 6.6,
+   "v": 82
   }
  ]
 }
