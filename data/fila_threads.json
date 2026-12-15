@@ -1,36 +1,5 @@
 [
  {
-  "quando": "2026-12-15T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Infidelidade · Prime Video\n2. Código Preto · Netflix\n3. O Diabo Veste Azul · Netflix\n4. Eu & Você na Toscana · Prime Video\n5. Primavera · Disney+\n6. Herói de Dois Mundos · Disney+\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/resumo-0f0e9967d5.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_1-5cca297318.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_2-4426799e45.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_3-0f65ed33ad.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/extra_1-bdd1ce6c4a.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/extra_2-f1aa8d5959.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/extra_3-9e9e70a045.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/extra_4-213d59aa54.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/saiu_1-85f83ed7a1.jpg"
-  ]
- },
- {
-  "quando": "2026-12-15T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje no Prime Video: Infidelidade (2002)\n⭐ 6,7 · Thriller, Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Prime Video",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_1-5cca297318.jpg"
- },
- {
-  "quando": "2026-12-15T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: Código Preto (2025)\n⭐ 6,4 · Mistério, Thriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_2-4426799e45.jpg"
- },
- {
   "quando": "2026-12-15T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
