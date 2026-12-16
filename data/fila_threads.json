@@ -1,44 +1,5 @@
 [
  {
-  "quando": "2026-12-15T19:00:00-03:00",
-  "rede": "instagram",
-  "tipo": "reel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Infidelidade · Prime Video\n2. Código Preto · Netflix\n3. O Diabo Veste Azul · Netflix\n4. Eu & Você na Toscana · Prime Video\n5. Primavera · Disney+\n6. Herói de Dois Mundos · Disney+\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/reel-649d44576e.mp4"
- },
- {
-  "quando": "2026-12-15T19:00:00-03:00",
-  "tipo": "enquete",
-  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
-  "poll": {
-   "option_a": "Infidelidade",
-   "option_b": "Código Preto",
-   "option_c": "O Diabo Veste Azul",
-   "option_d": "Eu & Você na Toscana"
-  },
-  "topico": "Streaming"
- },
- {
-  "quando": "2026-12-15T19:00:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: O Diabo Veste Azul (1995)\n⭐ 6,4 · Thriller, Crime\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/alerta_3-0f65ed33ad.jpg"
- },
- {
-  "quando": "2026-12-15T19:00:00-03:00",
-  "tipo": "saiu",
-  "texto": "👋 Saiu do Prime Video: 12 12 12 (2026)\n⭐ 6,0 · Action & Adventure, Crime\n\nQuem viu, viu. Vai fazer falta? 💔",
-  "topico": "Prime Video",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-15/saiu_1-85f83ed7a1.jpg"
- },
- {
-  "quando": "2026-12-15T21:00:00-03:00",
-  "tipo": "dica",
-  "texto": "🍿 Qual filme você indicaria pra alguém que não sabe o que assistir hoje? Deixa a dica aqui 👇",
-  "topico": "Filmes"
- },
- {
   "quando": "2026-12-16T12:20:00-03:00",
   "rede": "instagram",
   "tipo": "carrossel",
