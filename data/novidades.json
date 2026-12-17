@@ -1,42 +1,4 @@
 {
- "2026-12-09": [
-  {
-   "t": "Luz em Dias de Chuva",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 27.2,
-   "tipo": "tv",
-   "chave": "tv:307853",
-   "n": 8.6,
-   "v": 27
-  },
-  {
-   "t": "Amor Proibido",
-   "a": "2008",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 20.1,
-   "tipo": "tv",
-   "chave": "tv:17635",
-   "n": 6.8,
-   "v": 65
-  },
-  {
-   "t": "Reality: A Grande Ilusão",
-   "a": "2012",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 0.9,
-   "tipo": "movie",
-   "chave": "movie:103758",
-   "n": 7.1,
-   "v": 357
-  }
- ],
  "2026-12-10": [
   {
    "t": "Rebelião",
@@ -815,6 +777,68 @@
    "chave": "movie:1143508",
    "n": 7.2,
    "v": 54
+  }
+ ],
+ "2026-12-17": [
+  {
+   "t": "Harry Potter",
+   "a": "2026",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 27.5,
+   "tipo": "tv",
+   "chave": "tv:224377",
+   "n": 0,
+   "v": 0
+  },
+  {
+   "t": "A Mansão Savage",
+   "a": "2026",
+   "plataformas": [
+    "Paramount+"
+   ],
+   "p": 3.8,
+   "tipo": "movie",
+   "chave": "movie:1245859",
+   "n": 6.8,
+   "v": 61
+  },
+  {
+   "t": "हिट: द फर्स्ट केस",
+   "a": "2022",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 2.3,
+   "tipo": "movie",
+   "chave": "movie:887109",
+   "n": 6.5,
+   "v": 42
+  },
+  {
+   "t": "Salvando o General Yang",
+   "a": "2013",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 2.3,
+   "tipo": "movie",
+   "chave": "movie:181009",
+   "n": 6.4,
+   "v": 114
+  },
+  {
+   "t": "Esqueça Paris",
+   "a": "1995",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 1.8,
+   "tipo": "movie",
+   "chave": "movie:10525",
+   "n": 6.3,
+   "v": 176
   }
  ]
 }
