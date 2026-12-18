@@ -1,114 +1,4 @@
 {
- "2026-12-10": [
-  {
-   "t": "Rebelião",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 26.7,
-   "tipo": "tv",
-   "chave": "tv:338215",
-   "n": 6.4,
-   "v": 7
-  },
-  {
-   "t": "Rauls",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 22.6,
-   "tipo": "tv",
-   "chave": "tv:336108",
-   "n": 2.0,
-   "v": 3
-  },
-  {
-   "t": "Os Profes",
-   "a": "2019",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 13.5,
-   "tipo": "tv",
-   "chave": "tv:81924",
-   "n": 6.3,
-   "v": 46
-  },
-  {
-   "t": "NCIS: New York",
-   "a": "2026",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 13.5,
-   "tipo": "tv",
-   "chave": "tv:319800",
-   "n": 6.2,
-   "v": 15
-  },
-  {
-   "t": "Um Parto de Viagem",
-   "a": "2010",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 8.8,
-   "tipo": "movie",
-   "chave": "movie:41733",
-   "n": 6.4,
-   "v": 6094
-  },
-  {
-   "t": "O Albergue",
-   "a": "2006",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 6.2,
-   "tipo": "movie",
-   "chave": "movie:1690",
-   "n": 6.0,
-   "v": 4180
-  },
-  {
-   "t": "Sexo, Drogas e Jingle Bells",
-   "a": "2015",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 6.2,
-   "tipo": "movie",
-   "chave": "movie:296100",
-   "n": 6.1,
-   "v": 1916
-  },
-  {
-   "t": "O Ano que Vivemos em Perigo",
-   "a": "1982",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 2.8,
-   "tipo": "movie",
-   "chave": "movie:11541",
-   "n": 6.7,
-   "v": 383
-  },
-  {
-   "t": "Amor.com",
-   "a": "2017",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 1.1,
-   "tipo": "movie",
-   "chave": "movie:448763",
-   "n": 6.7,
-   "v": 127
-  }
- ],
  "2026-12-11": [
   {
    "t": "Lost",
@@ -839,6 +729,152 @@
    "chave": "movie:10525",
    "n": 6.3,
    "v": 176
+  }
+ ],
+ "2026-12-18": [
+  {
+   "t": "One-Punch Man",
+   "a": "2015",
+   "plataformas": [
+    "Disney+"
+   ],
+   "p": 36.9,
+   "tipo": "tv",
+   "chave": "tv:63926",
+   "n": 8.4,
+   "v": 4328
+  },
+  {
+   "t": "Uma Pitada de Açúcar",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 34.0,
+   "tipo": "movie",
+   "chave": "movie:1559982",
+   "n": 7.6,
+   "v": 9
+  },
+  {
+   "t": "Terra Descansada",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 25.3,
+   "tipo": "tv",
+   "chave": "tv:289729",
+   "n": 5.8,
+   "v": 5
+  },
+  {
+   "t": "Roubo pelos Mares 2",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 24.3,
+   "tipo": "movie",
+   "chave": "movie:1417487",
+   "n": 2.1,
+   "v": 4
+  },
+  {
+   "t": "Além do que os Olhos Veem",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 23.5,
+   "tipo": "tv",
+   "chave": "tv:320759",
+   "n": 6.0,
+   "v": 3
+  },
+  {
+   "t": "Alex Rider",
+   "a": "2020",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 15.7,
+   "tipo": "tv",
+   "chave": "tv:99799",
+   "n": 7.8,
+   "v": 385
+  },
+  {
+   "t": "Noites Brutais",
+   "a": "2022",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 14.8,
+   "tipo": "movie",
+   "chave": "movie:913290",
+   "n": 6.9,
+   "v": 3802
+  },
+  {
+   "t": "Ne Zha 2: O Renascer da Alma",
+   "a": "2025",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 13.4,
+   "tipo": "movie",
+   "chave": "movie:980477",
+   "n": 8.2,
+   "v": 895
+  },
+  {
+   "t": "Kung Fu",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 12.4,
+   "tipo": "movie",
+   "chave": "movie:1272405",
+   "n": 7.0,
+   "v": 4
+  },
+  {
+   "t": "O Guarda-Costas",
+   "a": "1992",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 7.6,
+   "tipo": "movie",
+   "chave": "movie:619",
+   "n": 6.7,
+   "v": 3421
+  },
+  {
+   "t": "A Estrela de Belém",
+   "a": "2017",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 5.9,
+   "tipo": "movie",
+   "chave": "movie:355547",
+   "n": 6.5,
+   "v": 634
+  },
+  {
+   "t": "Teoria do Caos",
+   "a": "2008",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 1.5,
+   "tipo": "movie",
+   "chave": "movie:12912",
+   "n": 6.4,
+   "v": 498
   }
  ]
 }
