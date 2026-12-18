@@ -1,43 +1,5 @@
 [
  {
-  "quando": "2026-12-18T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. One-Punch Man · Disney+\n2. Uma Pitada de Açúcar · Netflix\n3. Terra Descansada · Netflix\n4. Roubo pelos Mares 2 · Netflix\n5. Além do que os Olhos Veem · Netflix\n6. Alex Rider · Prime Video\n7. Noites Brutais · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/resumo-dfb879642a.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/alerta_1-32b8d71918.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/alerta_2-6b6aa7cea9.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/alerta_3-805b223b7b.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/extra_1-af0f8c08ef.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/extra_2-b32410cd4f.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/extra_3-079ba07350.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/extra_4-4fe9b9b1fd.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/extra_5-7866ac8934.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/saiu_1-8abf5d1c94.jpg"
-  ]
- },
- {
-  "quando": "2026-12-18T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova no Disney+: One-Punch Man (2015)\n⭐ 8,4 · Animação, Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Disney+",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/alerta_1-32b8d71918.jpg"
- },
- {
-  "quando": "2026-12-18T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: Uma Pitada de Açúcar (2026)\nDrama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-18/alerta_2-6b6aa7cea9.jpg"
- },
- {
-  "quando": "2026-12-18T12:20:00-03:00",
-  "tipo": "previa_indicacao",
-  "texto": "🎖️ Hoje às 18h tem indicação: um filme de guerra baseado em fatos reais, direto do streaming.\n\nSai aqui e no Insta @radardatela 👀",
-  "topico": "Filmes"
- },
- {
   "quando": "2026-12-18T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
