@@ -1,1 +1,73 @@
-[]
+[
+ {
+  "quando": "2026-12-21T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "carrossel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Garota Exemplar · Prime Video\n2. Contra o Tempo · Prime Video\n3. O Gângster, o Policial e o Diabo · Prime Video\n4. Alvin e os Esquilos: Na Estrada · Globoplay\n5. Evangelion: 2.22 Você (Não) Pode Avançar · Netflix\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/resumo-36eabfedce.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_1-b71769c02a.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_2-1578950d57.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_3-1ad3290983.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/extra_1-52bce6bbca.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/extra_2-975a9709ce.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/extra_3-6cba97012c.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/extra_4-07ce788cab.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/extra_5-7f8f2f27b8.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/saiu_1-0c54394ff1.jpg"
+  ]
+ },
+ {
+  "quando": "2026-12-21T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Prime Video: Garota Exemplar (2014)\n⭐ 7,9 · Mistério, Thriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_1-b71769c02a.jpg"
+ },
+ {
+  "quando": "2026-12-21T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Prime Video: Contra o Tempo (2011)\n⭐ 7,3 · Thriller, Ficção científica\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_2-1578950d57.jpg"
+ },
+ {
+  "quando": "2026-12-21T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Garota Exemplar · Prime Video\n2. Contra o Tempo · Prime Video\n3. O Gângster, o Policial e o Diabo · Prime Video\n4. Alvin e os Esquilos: Na Estrada · Globoplay\n5. Evangelion: 2.22 Você (Não) Pode Avançar · Netflix\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/reel-2e3b11a859.mp4"
+ },
+ {
+  "quando": "2026-12-21T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "Garota Exemplar",
+   "option_b": "Contra o Tempo",
+   "option_c": "O Gângster, o Policial e…",
+   "option_d": "Alvin e os Esquilos: Na…"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-12-21T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Prime Video: O Gângster, o Policial e o Diabo (2019)\n⭐ 7,9 · Ação, Crime\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/alerta_3-1ad3290983.jpg"
+ },
+ {
+  "quando": "2026-12-21T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu do Disney+: Uma Mente Excepcional (2024)\n⭐ 8,2 · Drama, Crime\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "Disney+",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-21/saiu_1-0c54394ff1.jpg"
+ },
+ {
+  "quando": "2026-12-21T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "🎬 Bora montar a lista da semana juntos: comenta um filme que você recomenda de olhos fechados 👇",
+  "topico": "Filmes"
+ }
+]
