@@ -1,126 +1,4 @@
 {
- "2026-12-16": [
-  {
-   "t": "Os Campeões",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 19.8,
-   "tipo": "movie",
-   "chave": "movie:1620662",
-   "n": 6.5,
-   "v": 4
-  },
-  {
-   "t": "Noites Brutais",
-   "a": "2022",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 13.9,
-   "tipo": "movie",
-   "chave": "movie:913290",
-   "n": 6.9,
-   "v": 3794
-  },
-  {
-   "t": "Vida",
-   "a": "2018",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 9.1,
-   "tipo": "tv",
-   "chave": "tv:77031",
-   "n": 6.4,
-   "v": 76
-  },
-  {
-   "t": "A 5ª Onda",
-   "a": "2016",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 8.2,
-   "tipo": "movie",
-   "chave": "movie:299687",
-   "n": 6.0,
-   "v": 6255
-  },
-  {
-   "t": "Em Silêncio",
-   "a": "2011",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 4.4,
-   "tipo": "movie",
-   "chave": "movie:81481",
-   "n": 8.2,
-   "v": 841
-  },
-  {
-   "t": "Um Robô em Curto Circuito 2",
-   "a": "1988",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 4.0,
-   "tipo": "movie",
-   "chave": "movie:11966",
-   "n": 6.2,
-   "v": 713
-  },
-  {
-   "t": "As Bestas",
-   "a": "2022",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 2.9,
-   "tipo": "movie",
-   "chave": "movie:848685",
-   "n": 7.5,
-   "v": 1018
-  },
-  {
-   "t": "Velha é a Vovozinha",
-   "a": "2014",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 2.6,
-   "tipo": "movie",
-   "chave": "movie:253065",
-   "n": 7.3,
-   "v": 129
-  },
-  {
-   "t": "Nas Muralhas da Fortaleza",
-   "a": "2017",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 2.4,
-   "tipo": "movie",
-   "chave": "movie:437081",
-   "n": 6.8,
-   "v": 170
-  },
-  {
-   "t": "É Preciso Acreditar",
-   "a": "2024",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 1.6,
-   "tipo": "movie",
-   "chave": "movie:1143508",
-   "n": 7.2,
-   "v": 54
-  }
- ],
  "2026-12-17": [
   {
    "t": "Harry Potter",
@@ -827,6 +705,104 @@
    "chave": "movie:254201",
    "n": 7.0,
    "v": 736
+  }
+ ],
+ "2026-12-23": [
+  {
+   "t": "South Park",
+   "a": "1997",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 116.4,
+   "tipo": "tv",
+   "chave": "tv:2190",
+   "n": 8.3,
+   "v": 5350
+  },
+  {
+   "t": "YAIBA: Samurai Legend",
+   "a": "2025",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 16.6,
+   "tipo": "tv",
+   "chave": "tv:254017",
+   "n": 7.2,
+   "v": 28
+  },
+  {
+   "t": "South Park: Entrando no Panderverso",
+   "a": "2023",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 2.1,
+   "tipo": "movie",
+   "chave": "movie:1190012",
+   "n": 7.5,
+   "v": 329
+  },
+  {
+   "t": "South Park: O Fim da Obesidade",
+   "a": "2024",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 2.1,
+   "tipo": "movie",
+   "chave": "movie:1290938",
+   "n": 7.4,
+   "v": 309
+  },
+  {
+   "t": "O Melhor Torcedor do Mundo",
+   "a": "2023",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 2.0,
+   "tipo": "movie",
+   "chave": "movie:888768",
+   "n": 7.1,
+   "v": 145
+  },
+  {
+   "t": "O Justiceiro",
+   "a": "1947",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 1.1,
+   "tipo": "movie",
+   "chave": "movie:18926",
+   "n": 7.0,
+   "v": 91
+  },
+  {
+   "t": "South Park 25° Aniversário: O Concerto",
+   "a": "2022",
+   "plataformas": [
+    "HBO Max"
+   ],
+   "p": 1.1,
+   "tipo": "movie",
+   "chave": "movie:1012290",
+   "n": 8.2,
+   "v": 61
+  },
+  {
+   "t": "Os Estagiários",
+   "a": "2013",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 0.3,
+   "tipo": "movie",
+   "chave": "movie:116741",
+   "n": 6.2,
+   "v": 4682
   }
  ]
 }
