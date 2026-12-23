@@ -1,37 +1,5 @@
 [
  {
-  "quando": "2026-12-23T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. South Park · HBO Max\n2. YAIBA: Samurai Legend · Netflix\n3. South Park: Entrando no Panderverso · HBO Max\n4. South Park: O Fim da Obesidade · HBO Max\n5. O Melhor Torcedor do Mundo · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/resumo-8ee879287f.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/alerta_1-ddf1388c00.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/alerta_2-a419bcc83a.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/alerta_3-6a53850a66.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/extra_1-c820917f46.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/extra_2-6730d04fde.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/extra_3-b19d0f896a.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/extra_4-943bf3fd41.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/extra_5-43dacd3bdb.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/saiu_1-14442ba41d.jpg"
-  ]
- },
- {
-  "quando": "2026-12-23T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova na HBO Max: South Park (1997)\n⭐ 8,3 · Comédia, Animação\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "HBO Max",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/alerta_1-ddf1388c00.jpg"
- },
- {
-  "quando": "2026-12-23T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova na Netflix: YAIBA: Samurai Legend (2025)\n⭐ 7,2 · Action & Adventure, Animação\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-23/alerta_2-a419bcc83a.jpg"
- },
- {
   "quando": "2026-12-23T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
