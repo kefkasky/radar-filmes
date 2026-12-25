@@ -1,150 +1,4 @@
 {
- "2026-12-18": [
-  {
-   "t": "One-Punch Man",
-   "a": "2015",
-   "plataformas": [
-    "Disney+"
-   ],
-   "p": 36.9,
-   "tipo": "tv",
-   "chave": "tv:63926",
-   "n": 8.4,
-   "v": 4328
-  },
-  {
-   "t": "Uma Pitada de Açúcar",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 34.0,
-   "tipo": "movie",
-   "chave": "movie:1559982",
-   "n": 7.6,
-   "v": 9
-  },
-  {
-   "t": "Terra Descansada",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 25.3,
-   "tipo": "tv",
-   "chave": "tv:289729",
-   "n": 5.8,
-   "v": 5
-  },
-  {
-   "t": "Roubo pelos Mares 2",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 24.3,
-   "tipo": "movie",
-   "chave": "movie:1417487",
-   "n": 2.1,
-   "v": 4
-  },
-  {
-   "t": "Além do que os Olhos Veem",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 23.5,
-   "tipo": "tv",
-   "chave": "tv:320759",
-   "n": 6.0,
-   "v": 3
-  },
-  {
-   "t": "Alex Rider",
-   "a": "2020",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 15.7,
-   "tipo": "tv",
-   "chave": "tv:99799",
-   "n": 7.8,
-   "v": 385
-  },
-  {
-   "t": "Noites Brutais",
-   "a": "2022",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 14.8,
-   "tipo": "movie",
-   "chave": "movie:913290",
-   "n": 6.9,
-   "v": 3802
-  },
-  {
-   "t": "Ne Zha 2: O Renascer da Alma",
-   "a": "2025",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 13.4,
-   "tipo": "movie",
-   "chave": "movie:980477",
-   "n": 8.2,
-   "v": 895
-  },
-  {
-   "t": "Kung Fu",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 12.4,
-   "tipo": "movie",
-   "chave": "movie:1272405",
-   "n": 7.0,
-   "v": 4
-  },
-  {
-   "t": "O Guarda-Costas",
-   "a": "1992",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 7.6,
-   "tipo": "movie",
-   "chave": "movie:619",
-   "n": 6.7,
-   "v": 3421
-  },
-  {
-   "t": "A Estrela de Belém",
-   "a": "2017",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 5.9,
-   "tipo": "movie",
-   "chave": "movie:355547",
-   "n": 6.5,
-   "v": 634
-  },
-  {
-   "t": "Teoria do Caos",
-   "a": "2008",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 1.5,
-   "tipo": "movie",
-   "chave": "movie:12912",
-   "n": 6.4,
-   "v": 498
-  }
- ],
  "2026-12-19": [
   {
    "t": "Ray Gunn",
@@ -851,6 +705,188 @@
    "chave": "movie:73873",
    "n": 6.3,
    "v": 548
+  }
+ ],
+ "2026-12-25": [
+  {
+   "t": "As Novas Desventuras de Cliff Booth",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 179.5,
+   "tipo": "movie",
+   "chave": "movie:1457866",
+   "n": 7.4,
+   "v": 208
+  },
+  {
+   "t": "Dando o Troco",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 139.3,
+   "tipo": "movie",
+   "chave": "movie:1620334",
+   "n": 5.2,
+   "v": 5
+  },
+  {
+   "t": "Top Gun: Maverick",
+   "a": "2022",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 31.4,
+   "tipo": "movie",
+   "chave": "movie:361743",
+   "n": 8.1,
+   "v": 12114
+  },
+  {
+   "t": "Verity",
+   "a": "2026",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 29.7,
+   "tipo": "movie",
+   "chave": "movie:1283515",
+   "n": 6.9,
+   "v": 925
+  },
+  {
+   "t": "Superman",
+   "a": "2025",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 25.0,
+   "tipo": "movie",
+   "chave": "movie:1061474",
+   "n": 7.3,
+   "v": 5953
+  },
+  {
+   "t": "Top Gun - Ases Indomáveis",
+   "a": "1986",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 16.7,
+   "tipo": "movie",
+   "chave": "movie:744",
+   "n": 7.1,
+   "v": 10227
+  },
+  {
+   "t": "Grachi: Uma Vida de Pura Magia",
+   "a": "2011",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 13.5,
+   "tipo": "tv",
+   "chave": "tv:38233",
+   "n": 8.3,
+   "v": 29
+  },
+  {
+   "t": "Babilônia",
+   "a": "2022",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 13.2,
+   "tipo": "movie",
+   "chave": "movie:615777",
+   "n": 7.3,
+   "v": 4105
+  },
+  {
+   "t": "Karatê Kid: Lendas",
+   "a": "2025",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 8.2,
+   "tipo": "movie",
+   "chave": "movie:1011477",
+   "n": 7.0,
+   "v": 1387
+  },
+  {
+   "t": "Meia Noite em Paris",
+   "a": "2011",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 6.7,
+   "tipo": "movie",
+   "chave": "movie:59436",
+   "n": 7.5,
+   "v": 8071
+  },
+  {
+   "t": "Amigas Sem Filtro",
+   "a": "2026",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 5.9,
+   "tipo": "movie",
+   "chave": "movie:1341138",
+   "n": 6.4,
+   "v": 84
+  },
+  {
+   "t": "Pegando Fogo",
+   "a": "2015",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 5.7,
+   "tipo": "movie",
+   "chave": "movie:295964",
+   "n": 6.5,
+   "v": 3713
+  },
+  {
+   "t": "Miraculous World: Londres, Corrida Contra o Tempo",
+   "a": "2024",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 3.9,
+   "tipo": "movie",
+   "chave": "movie:1147416",
+   "n": 7.6,
+   "v": 339
+  },
+  {
+   "t": "Em Luta Pelo Amor",
+   "a": "1998",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 3.9,
+   "tipo": "movie",
+   "chave": "movie:8583",
+   "n": 7.0,
+   "v": 308
+  },
+  {
+   "t": "O Despertar de um Homem",
+   "a": "1993",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 3.6,
+   "tipo": "movie",
+   "chave": "movie:8092",
+   "n": 7.1,
+   "v": 1146
   }
  ]
 }
