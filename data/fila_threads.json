@@ -1,43 +1,5 @@
 [
  {
-  "quando": "2026-12-25T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. As Novas Desventuras de Cliff Booth · Netflix\n2. Dando o Troco · Netflix\n3. Top Gun: Maverick · Netflix\n4. Verity · Prime Video\n5. Superman · Netflix\n6. Top Gun - Ases Indomáveis · Netflix\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/resumo-c72ff473e1.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/alerta_1-3e385caf2b.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/alerta_2-bfe0ba4801.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/alerta_3-43d55ab533.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/extra_1-ebe17125cb.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/extra_2-e023444d55.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/extra_3-8514bff017.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/extra_4-ff1ab9acda.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/extra_5-062aa62605.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/saiu_1-bf4f8c97c3.jpg"
-  ]
- },
- {
-  "quando": "2026-12-25T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: As Novas Desventuras de Cliff Booth (2026)\n⭐ 7,4 · Comédia, Drama\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/alerta_1-3e385caf2b.jpg"
- },
- {
-  "quando": "2026-12-25T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: Dando o Troco (2026)\nComédia, Thriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-25/alerta_2-bfe0ba4801.jpg"
- },
- {
-  "quando": "2026-12-25T12:20:00-03:00",
-  "tipo": "previa_indicacao",
-  "texto": "🎖️ Hoje às 18h tem indicação: um filme de guerra baseado em fatos reais, direto do streaming.\n\nSai aqui e no Insta @radardatela 👀",
-  "topico": "Filmes"
- },
- {
   "quando": "2026-12-25T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
