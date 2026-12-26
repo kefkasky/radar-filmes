@@ -1,126 +1,4 @@
 {
- "2026-12-19": [
-  {
-   "t": "Ray Gunn",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 89.3,
-   "tipo": "movie",
-   "chave": "movie:940009",
-   "n": 8.0,
-   "v": 58
-  },
-  {
-   "t": "Frisco King",
-   "a": "2026",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 51.5,
-   "tipo": "tv",
-   "chave": "tv:296244",
-   "n": 8.8,
-   "v": 5
-  },
-  {
-   "t": "Quiztopia",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 23.6,
-   "tipo": "tv",
-   "chave": "tv:283220",
-   "n": 5.1,
-   "v": 5
-  },
-  {
-   "t": "Felicidades",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 18.5,
-   "tipo": "movie",
-   "chave": "movie:1619544",
-   "n": 6.8,
-   "v": 4
-  },
-  {
-   "t": "Kung Fu Panda",
-   "a": "2008",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 18.4,
-   "tipo": "movie",
-   "chave": "movie:9502",
-   "n": 7.3,
-   "v": 13320
-  },
-  {
-   "t": "O Criadouro",
-   "a": "2026",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 18.4,
-   "tipo": "movie",
-   "chave": "movie:1496696",
-   "n": 7.1,
-   "v": 155
-  },
-  {
-   "t": "The Chosen: Os Três Reis",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 13.1,
-   "tipo": "movie",
-   "chave": "movie:1822888",
-   "n": 6.0,
-   "v": 1
-  },
-  {
-   "t": "ఈNఈ Repeat",
-   "a": "2026",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 12.4,
-   "tipo": "movie",
-   "chave": "movie:1505644",
-   "n": 7.0,
-   "v": 3
-  },
-  {
-   "t": "Evangelion: 3.0+1.01 A Esperança",
-   "a": "2021",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 7.4,
-   "tipo": "movie",
-   "chave": "movie:283566",
-   "n": 8.2,
-   "v": 1026
-  },
-  {
-   "t": "Revivendo o Natal",
-   "a": "2011",
-   "plataformas": [
-    "Paramount+"
-   ],
-   "p": 3.7,
-   "tipo": "movie",
-   "chave": "movie:81393",
-   "n": 6.1,
-   "v": 319
-  }
- ],
  "2026-12-20": [
   {
    "t": "Resident Evil",
@@ -887,6 +765,80 @@
    "chave": "movie:8092",
    "n": 7.1,
    "v": 1146
+  }
+ ],
+ "2026-12-26": [
+  {
+   "t": "Missão Cruzada 2",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 40.0,
+   "tipo": "movie",
+   "chave": "movie:1579433",
+   "n": 7.3,
+   "v": 7
+  },
+  {
+   "t": "Incompletos",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 14.0,
+   "tipo": "movie",
+   "chave": "movie:1395907",
+   "n": 10.0,
+   "v": 2
+  },
+  {
+   "t": "Niko ja myrskyporojen arvoitus",
+   "a": "2024",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 3.2,
+   "tipo": "movie",
+   "chave": "movie:717196",
+   "n": 7.4,
+   "v": 49
+  },
+  {
+   "t": "American Ultra: Armados e Alucinados",
+   "a": "2015",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 3.1,
+   "tipo": "movie",
+   "chave": "movie:261392",
+   "n": 6.1,
+   "v": 3097
+  },
+  {
+   "t": "Os Mortos Não Matam",
+   "a": "2024",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 2.0,
+   "tipo": "movie",
+   "chave": "movie:1032425",
+   "n": 6.5,
+   "v": 238
+  },
+  {
+   "t": "Escola da Vida",
+   "a": "2005",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 1.2,
+   "tipo": "movie",
+   "chave": "movie:35320",
+   "n": 6.4,
+   "v": 173
   }
  ]
 }

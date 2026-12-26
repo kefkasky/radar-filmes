@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "quando": "2026-12-26T12:20:00-03:00",
+  "rede": "instagram",
+  "tipo": "carrossel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Missão Cruzada 2 · Netflix\n2. Incompletos · Netflix\n3. Niko ja myrskyporojen arvoitus · Prime Video\n4. American Ultra: Armados e Alucinados · Prime Video\n5. Os Mortos Não Matam · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "imagens_url": [
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/resumo-ee8bebb2fe.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_1-d2acb49a2c.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_2-8e38ccb8e7.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_3-b4c6d052f2.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/extra_1-f339f82e66.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/extra_2-e5ebff0a90.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/extra_3-a7ef2b5677.jpg",
+   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/saiu_1-27593b35fa.jpg"
+  ]
+ },
+ {
+  "quando": "2026-12-26T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: Missão Cruzada 2 (2026)\nAção, Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_1-d2acb49a2c.jpg"
+ },
+ {
+  "quando": "2026-12-26T12:20:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje na Netflix: Incompletos (2026)\nComédia, Romance\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_2-8e38ccb8e7.jpg"
+ },
+ {
+  "quando": "2026-12-26T12:20:00-03:00",
+  "tipo": "previa_indicacao",
+  "texto": "💘 Hoje às 18h tem indicação de sábado: um romance pra ver a dois.\n\nSai aqui e no Insta @radardatela 👀",
+  "topico": "Filmes"
+ },
+ {
+  "quando": "2026-12-26T19:00:00-03:00",
+  "rede": "instagram",
+  "tipo": "reel",
+  "texto": "📡 Chegou hoje no streaming:\n\n1. Missão Cruzada 2 · Netflix\n2. Incompletos · Netflix\n3. Niko ja myrskyporojen arvoitus · Prime Video\n4. American Ultra: Armados e Alucinados · Prime Video\n5. Os Mortos Não Matam · Prime Video\n\nQual vai pra sua lista? 🍿\n\n#streaming #filmes #series #oqueassistir #lancamentos",
+  "video_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/reel-bf781d7878.mp4"
+ },
+ {
+  "quando": "2026-12-26T19:00:00-03:00",
+  "tipo": "enquete",
+  "texto": "📊 Chegou hoje no streaming. Qual desses você assiste primeiro? Vota aí 👇",
+  "poll": {
+   "option_a": "Missão Cruzada 2",
+   "option_b": "Incompletos",
+   "option_c": "Niko ja myrskyporojen ar…",
+   "option_d": "American Ultra: Armados…"
+  },
+  "topico": "Streaming"
+ },
+ {
+  "quando": "2026-12-26T19:00:00-03:00",
+  "tipo": "alerta",
+  "texto": "🍿 Chegou hoje no Prime Video: Niko ja myrskyporojen arvoitus (2024)\n⭐ 7,4 · Animação, Família\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
+  "topico": "Prime Video",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/alerta_3-b4c6d052f2.jpg"
+ },
+ {
+  "quando": "2026-12-26T19:00:00-03:00",
+  "tipo": "saiu",
+  "texto": "👋 Saiu da Netflix: O Amor Pode Ser Traduzido? (2026)\n⭐ 8,4 · Drama, Comédia\n\nQuem viu, viu. Vai fazer falta? 💔",
+  "topico": "Netflix",
+  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-26/saiu_1-27593b35fa.jpg"
+ },
+ {
+  "quando": "2026-12-26T21:00:00-03:00",
+  "tipo": "dica",
+  "texto": "🛋️ Plano pra hoje à noite: deixa a sua indicação de filme que vale o play 👇",
+  "topico": "Filmes"
+ }
+]
