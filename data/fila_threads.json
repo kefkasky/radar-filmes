@@ -1,22 +1,5 @@
 [
  {
-  "quando": "2026-12-29T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "🍿 Chegou hoje na Netflix: Zoe, Minha Amiga Morta (2024)\n⭐ 6,3 · Comédia, Guerra\n\nJá tá liberado pra dar o play. Vai assistir? 👀\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-29/alerta_1-ed2cf65728.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-29/saiu_1-93dfaa1668.jpg"
-  ]
- },
- {
-  "quando": "2026-12-29T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na Netflix: Zoe, Minha Amiga Morta (2024)\n⭐ 6,3 · Comédia, Guerra\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-29/alerta_1-ed2cf65728.jpg"
- },
- {
   "quando": "2026-12-29T19:00:00-03:00",
   "tipo": "saiu",
   "texto": "👋 Saiu da Netflix: Fargo (2014)\n⭐ 8,3 · Crime, Drama\n\nQuem viu, viu. Vai fazer falta? 💔",
