@@ -1,102 +1,4 @@
 {
- "2026-12-23": [
-  {
-   "t": "South Park",
-   "a": "1997",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 116.4,
-   "tipo": "tv",
-   "chave": "tv:2190",
-   "n": 8.3,
-   "v": 5350
-  },
-  {
-   "t": "YAIBA: Samurai Legend",
-   "a": "2025",
-   "plataformas": [
-    "Netflix"
-   ],
-   "p": 16.6,
-   "tipo": "tv",
-   "chave": "tv:254017",
-   "n": 7.2,
-   "v": 28
-  },
-  {
-   "t": "South Park: Entrando no Panderverso",
-   "a": "2023",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 2.1,
-   "tipo": "movie",
-   "chave": "movie:1190012",
-   "n": 7.5,
-   "v": 329
-  },
-  {
-   "t": "South Park: O Fim da Obesidade",
-   "a": "2024",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 2.1,
-   "tipo": "movie",
-   "chave": "movie:1290938",
-   "n": 7.4,
-   "v": 309
-  },
-  {
-   "t": "O Melhor Torcedor do Mundo",
-   "a": "2023",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 2.0,
-   "tipo": "movie",
-   "chave": "movie:888768",
-   "n": 7.1,
-   "v": 145
-  },
-  {
-   "t": "O Justiceiro",
-   "a": "1947",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 1.1,
-   "tipo": "movie",
-   "chave": "movie:18926",
-   "n": 7.0,
-   "v": 91
-  },
-  {
-   "t": "South Park 25° Aniversário: O Concerto",
-   "a": "2022",
-   "plataformas": [
-    "HBO Max"
-   ],
-   "p": 1.1,
-   "tipo": "movie",
-   "chave": "movie:1012290",
-   "n": 8.2,
-   "v": 61
-  },
-  {
-   "t": "Os Estagiários",
-   "a": "2013",
-   "plataformas": [
-    "Prime Video"
-   ],
-   "p": 0.3,
-   "tipo": "movie",
-   "chave": "movie:116741",
-   "n": 6.2,
-   "v": 4682
-  }
- ],
  "2026-12-24": [
   {
    "t": "Babilônia",
@@ -599,6 +501,44 @@
    "chave": "movie:1128505",
    "n": 6.3,
    "v": 110
+  }
+ ],
+ "2026-12-30": [
+  {
+   "t": "The Fable",
+   "a": "2024",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 23.7,
+   "tipo": "tv",
+   "chave": "tv:238843",
+   "n": 7.7,
+   "v": 55
+  },
+  {
+   "t": "Sob Influência: A Coreia das Drogas",
+   "a": "2026",
+   "plataformas": [
+    "Netflix"
+   ],
+   "p": 12.8,
+   "tipo": "tv",
+   "chave": "tv:344317",
+   "n": 9.0,
+   "v": 3
+  },
+  {
+   "t": "Amores Materialistas",
+   "a": "2025",
+   "plataformas": [
+    "Prime Video"
+   ],
+   "p": 9.7,
+   "tipo": "movie",
+   "chave": "movie:1136867",
+   "n": 6.2,
+   "v": 1596
   }
  ]
 }
