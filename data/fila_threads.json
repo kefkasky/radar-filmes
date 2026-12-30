@@ -1,32 +1,5 @@
 [
  {
-  "quando": "2026-12-30T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. The Fable · Netflix\n2. Sob Influência: A Coreia das Drogas · Netflix\n3. Amores Materialistas · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/resumo-f64b147a6f.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/alerta_1-7fecf5ab6a.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/alerta_2-547ab7391f.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/alerta_3-88d891f975.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/saiu_1-7850f7a80e.jpg"
-  ]
- },
- {
-  "quando": "2026-12-30T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova na Netflix: The Fable (2024)\n⭐ 7,7 · Animação, Comédia\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/alerta_1-7fecf5ab6a.jpg"
- },
- {
-  "quando": "2026-12-30T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Série nova na Netflix: Sob Influência: A Coreia das Drogas (2026)\nDocumentário, Crime\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Netflix",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-30/alerta_2-547ab7391f.jpg"
- },
- {
   "quando": "2026-12-30T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
