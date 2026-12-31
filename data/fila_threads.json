@@ -1,32 +1,5 @@
 [
  {
-  "quando": "2026-12-31T12:20:00-03:00",
-  "rede": "instagram",
-  "tipo": "carrossel",
-  "texto": "📡 Chegou hoje no streaming:\n\n1. Sua Mãe, Sua Mãe, Sua Mãe · Prime Video\n2. O Vizinho · HBO Max\n3. La Esclava Blanca · Prime Video\n\nQual vai pra sua lista? 🍿\n\n👉 Arrasta pro lado pra ver todos\n\n#streaming #filmes #series #oqueassistir #lancamentos",
-  "imagens_url": [
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/resumo-ca5de781dd.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/alerta_1-0cb25e32fe.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/alerta_2-11bc29400b.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/alerta_3-88bad119e4.jpg",
-   "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/saiu_1-0252b99535.jpg"
-  ]
- },
- {
-  "quando": "2026-12-31T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje no Prime Video: Sua Mãe, Sua Mãe, Sua Mãe (2026)\n⭐ 6,5 · Crime, Thriller\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "Prime Video",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/alerta_1-0cb25e32fe.jpg"
- },
- {
-  "quando": "2026-12-31T12:20:00-03:00",
-  "tipo": "alerta",
-  "texto": "🍿 Chegou hoje na HBO Max: O Vizinho (2008)\n⭐ 6,0 · Drama, Crime\n\nJá tá liberado pra dar o play. Vai assistir? 👀",
-  "topico": "HBO Max",
-  "imagem_url": "https://raw.githubusercontent.com/kefkasky/radar-da-tela-midia/main/posts/2026-12-31/alerta_2-11bc29400b.jpg"
- },
- {
   "quando": "2026-12-31T19:00:00-03:00",
   "rede": "instagram",
   "tipo": "reel",
